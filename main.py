@@ -208,10 +208,11 @@ def draw_rich(x, y, pairs, max_w, lh):
 LEAD = (
     "TRADE — WASHINGTON",
     "US PROPOSES NEW TARIFFS ON 14 TRADING PARTNERS",
-    "The United States proposed country-specific tariffs on 14 trading "
-    "partners, including China, the European Union, Japan and India. "
-    "India faces a 25% rate, the second-highest announced, behind "
-    "Vietnam's 35%; Taiwan faces 15%, with semiconductors exempt.",
+    "The United States proposed tariffs on 14 trading partners, "
+    "including China, the European Union, Japan and India. India "
+    "faces 25% — 17% with a trade deal — second-highest behind "
+    "Vietnam's 35%. Taiwan faces 15%, semiconductors exempt. "
+    "Nothing is in force yet; hearings open on 25 January.",
 )
 
 RIYADH = (
@@ -220,7 +221,8 @@ RIYADH = (
     "Saudi air defences destroyed two Houthi ballistic missiles fired at "
     "Riyadh. The Houthis also claimed attacks on Saudi ports and the Ras "
     "Tanura oil refinery, as Brent crude topped $94 a barrel. On Tuesday "
-    "a Houthi drone struck a Riyadh tower, injuring 11 people.",
+    "a Houthi drone struck a Riyadh tower, injuring 11 people. Explosions "
+    "were heard across the capital.",
 )
 
 ROW_ONE = [
@@ -228,19 +230,19 @@ ROW_ONE = [
         "EGYPT — CAIRO",
         "TANKER FIRE KILLS 31 IN CAIRO",
         "A fuel tanker overturned and burst into flames on the ring road; "
-        "at least 31 people died and about 21 were injured.",
+        "at least 31 died and about 21 were injured.",
     ),
     (
         "EUROPE — WAR IN UKRAINE",
         "FIVE JETS HIT AT RUSSIAN BASE",
         "Kyiv said the strike on Savasleyka airbase damaged three "
-        "MiG-31 jets and two Su-34 fighter-bombers. Missiles hit Kyiv.",
+        "MiG-31 jets and two Su-34s. Missiles hit Kyiv.",
     ),
     (
         "EUROPE — BRUSSELS",
         "EU CLASH OVER €45BN UKRAINE LOAN",
-        "Leaders meeting in Brussels struggled to bridge divisions over "
-        "the loan for next year and the bloc's 2028–34 budget.",
+        "Leaders struggled to bridge divisions over the loan for next "
+        "year and the bloc's 2028–34 budget.",
     ),
 ]
 
@@ -249,7 +251,8 @@ ROW_TWO = [
         "SPACE — TIANGONG",
         "FIRST PAKISTANI ABOARD TIANGONG",
         "Muhammad Zeeshan Ali reached the station aboard Shenzhou-24, "
-        "the first foreign national to join its crew.",
+        "the first foreign national to join its crew, on a five-day "
+        "mission.",
     ),
     (
         "ASIA — WEST JAVA",
@@ -260,30 +263,39 @@ ROW_TWO = [
     (
         "MARKETS — NEW YORK",
         "NASDAQ NEARS BEAR MARKET",
-        "Nvidia fell 3.9% as jitters over AI valuations hit Wall Street, "
-        "extending the sell-off in AI-linked shares.",
+        "Nvidia fell 3.9% as AI jitters hit Wall Street, and S&P warned "
+        "it may cut the chipmaker's credit rating.",
     ),
 ]
 
 BRIEFS = [
     ("IN NUMBERS — ", "brief_b"),
-    ("14 economies face new US tariffs • Brent crude tops $94 • "
-     "€45bn loan debated in Brussels • ", "brief"),
-    ("NORTH KOREA — ", "brief_b"),
-    ("Kim Jong Un urges wider deployment of tactical nuclear weapons • ", "brief"),
+    ("14 economies face new US tariffs • €45bn loan debated in "
+     "Brussels • Bank of Korea raises rates to 3.25% • ", "brief"),
     ("HORMUZ — ", "brief_b"),
     ("Iran claims its mines hit two ships in the Strait of Hormuz • ", "brief"),
+    ("IRAN — ", "brief_b"),
+    ("US tells its citizens to leave Iran as fears of a new war grow • ", "brief"),
+    ("HEALTH — ", "brief_b"),
+    ("Ebola cases in DR Congo pass 12,000, its worst outbreak • ", "brief"),
+    ("WEATHER — ", "brief_b"),
+    ("King tides and storms flood California's coast, wrecking part "
+     "of Pacifica pier • ", "brief"),
     ("SPAIN — ", "brief_b"),
-    ("Snap election on Sunday could end eight years of left-wing government • ", "brief"),
+    ("Snap election on Sunday could end eight years of left-wing rule • ", "brief"),
     ("FOOTBALL — ", "brief_b"),
     ("Liverpool win 3–0 at Club Brugge; Lille stun Bayern Munich 2–1; "
      "Roma hold Paris 2–2; Barcelona win 4–1 at Sabah • ", "brief"),
     ("OPEC+ — ", "brief_b"),
-    ("Ministers meet on Sunday to set 2027 output policy", "brief"),
+    ("Ministers meet on Sunday to set 2027 output policy • ", "brief"),
+    ("CULTURE — ", "brief_b"),
+    ("Jennifer Barreto of Puerto Rico wins Miss Universe 2026 in "
+     "San Juan, its first married winner", "brief"),
 ]
 
-SOURCES = ("Compiled from reports by Reuters • BBC • France 24 • The Hindu "
-           "• UEFA — all events reported on Thursday 26 November 2026")
+SOURCES = ("Compiled from reports by Reuters • BBC • Al Jazeera • Guardian "
+           "• Euronews • CNBC • UEFA — all events reported on Thursday "
+           "26 November 2026")
 
 
 # ---------------------------------------------------------------- layout
@@ -295,32 +307,32 @@ CONTENT_W = W - 2 * MARGIN
 def story(x, y, w, item, head_font, head_lh):
     kicker, headline, body = item
     draw_text(x, y, kicker, "kicker", RED, tracking=2)
-    y += 21
+    y += 20
     y = draw_wrapped(x, y, headline, head_font, w, head_lh, INK)
     y += 4
-    y = draw_wrapped(x, y, body, "body", w, 22, INK)
+    y = draw_wrapped(x, y, body, "body", w, 21, INK)
     return y
 
 
 def draw_page():
     fill_rect(0, 0, W, H, PAPER)
-    y = 20
+    y = 14
     fill_rect(MARGIN, y, CONTENT_W, 1, INK)
-    y += 9
+    y += 7
     draw_centered(W // 2, y, "ALL THE DAY'S NEWS — ON ONE PAGE",
                   "kicker", INK, tracking=4)
-    y += line_height("kicker") + 4
+    y += line_height("kicker") + 3
     fill_rect(MARGIN, y, CONTENT_W, 4, INK)
     y += 3
     fill_rect(MARGIN, y, CONTENT_W, 1, INK)
-    y += 9
+    y += 7
 
     draw_centered(W // 2, y, "THE WORLD TODAY", "masthead", INK)
-    y += line_height("masthead") + 2
+    y += line_height("masthead")
     fill_rect(MARGIN, y, CONTENT_W, 1, INK)
-    y += 6
+    y += 4
 
-    band_h = 44
+    band_h = 40
     fill_rect(MARGIN, y, CONTENT_W, band_h, INK)
     text_y = y + (band_h - line_height("dateline")) // 2
     draw_text(MARGIN + 16, text_y, "THURSDAY, 26 NOVEMBER 2026",
@@ -328,34 +340,34 @@ def draw_page():
     right = "THE DAY IN ONE IMAGE"
     draw_text(MARGIN + CONTENT_W - 16 - text_width(right, "dateline"),
               text_y, right, "dateline", PAPER)
-    y += band_h + 9
+    y += band_h + 7
 
     # Lead story and the Riyadh story, side by side.
     lead_w = 586
     side_x = MARGIN + lead_w + 28
     side_w = W - MARGIN - side_x
-    lead_bottom = story(MARGIN, y, lead_w, LEAD, "lead", 56)
-    side_bottom = story(side_x, y, side_w, RIYADH, "head", 36)
-    y = max(lead_bottom, side_bottom) + 8
+    lead_bottom = story(MARGIN, y, lead_w, LEAD, "lead", 52)
+    side_bottom = story(side_x, y, side_w, RIYADH, "head", 34)
+    y = max(lead_bottom, side_bottom) + 7
     fill_rect(MARGIN, y, CONTENT_W, 1, INK)
-    y += 8
+    y += 6
 
     # Two rows of three shorter stories.
     col_w = 300
     col_x = [MARGIN, MARGIN + 326, MARGIN + 652]
     for row in (ROW_ONE, ROW_TWO):
-        bottoms = [story(col_x[i], y, col_w, row[i], "head_sm", 30)
+        bottoms = [story(col_x[i], y, col_w, row[i], "head_sm", 29)
                    for i in range(3)]
         bottom = max(bottoms)
         for x in col_x[1:]:
             fill_rect(x - 13, y, 1, bottom - y, FAINT)
-        y = bottom + 8
+        y = bottom + 6
         fill_rect(MARGIN, y, CONTENT_W, 1, INK)
-        y += 8
+        y += 6
 
     # The day in numbers and the briefs, as one flowing rich-text block.
     y = draw_rich(MARGIN, y, BRIEFS, CONTENT_W, 20)
-    y += 4
+    y += 3
     draw_centered(W // 2, y, SOURCES, "footer", GRAY)
 
 

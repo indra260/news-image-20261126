@@ -38,8 +38,11 @@ summaries on the page stick to what those reports said.
 
 1. **US proposes new tariffs on 14 trading partners** (lead) —
    country-specific rates including China, the EU, Japan and India;
-   India 25% (second-highest, per The Hindu); Taiwan up to 15% with
-   semiconductors exempt. Sources: BBC News, The Hindu, One Turn News.
+   India 25%, or 17% with a trade deal (second-highest, per
+   The Hindu); Vietnam up to 35%; Taiwan 15% with semiconductors
+   exempt; nothing in force yet, hearings open 25 January 2027.
+   Sources: BBC News, The Hindu, USTR reporting via LexBlog,
+   Flexport and HIDA.
 2. **Houthi missiles downed over Riyadh** — Saudi air defences
    destroyed two Houthi ballistic missiles fired at Riyadh; the
    Houthis also claimed attacks on Saudi ports and the Ras Tanura
@@ -55,19 +58,27 @@ summaries on the page stick to what those reports said.
    2028–34 budget, in Brussels. Source: Daily Summary Of.
 6. **First Pakistani astronaut aboard Tiangong** — Muhammad Zeeshan
    Ali arrived on Shenzhou-24, the first foreign national to join
-   the Chinese station. Source: One Turn News.
+   the Chinese station, on a five-day mission. Sources: The Guardian,
+   AFP, One Turn News.
 7. **Indonesian gold mine flood** — 13 confirmed dead; rescuers in
    Bogor regency, West Java, searched for 13 more trapped in a
    flooded illegal mine. Sources: Reuters, Daily Summary Of.
 8. **AI sell-off / Nasdaq near bear market** — Nvidia fell 3.9% as
-   AI jitters hit Wall Street. Sources: One Turn News, The Edition.
-9. Briefs — Kim Jong Un urges wider tactical-nuclear deployment
-   (KCNA via Daily Summary Of); Spain's snap election on Sunday
-   29 November (Daily Summary Of); Champions League: Liverpool 3–0
-   at Club Brugge, Lille 2–1 Bayern Munich, Roma 2–2 Paris,
-   Barcelona 4–1 at Sabah (One Turn News, The Edition, UEFA);
-   Iran's claim that its mines hit two ships in the Strait of
-   Hormuz, and Sunday's OPEC+ meeting on 2027 output (Reuters).
+   AI jitters hit Wall Street, and S&P warned it may cut Nvidia's
+   credit rating. Sources: Sky News, BBC Business, One Turn News.
+9. Briefs — Iran's claim that its mines hit two ships in the Strait
+   of Hormuz, and Sunday's OPEC+ meeting on 2027 output (Reuters);
+   the US telling its citizens to leave Iran as war fears grow
+   (Euronews, Middle East Eye); Ebola cases in DR Congo passing
+   12,000 in its worst outbreak (Al Jazeera); king tides and storms
+   flooding California's coast and wrecking part of the Pacifica
+   pier (The Guardian, Phys.org); Spain's snap election on Sunday
+   29 November (Daily Summary Of); the Bank of Korea raising rates
+   to 3.25% (CNBC); Champions League: Liverpool 3–0 at Club Brugge,
+   Lille 2–1 Bayern Munich, Roma 2–2 Paris, Barcelona 4–1 at Sabah
+   (BBC Sport, UEFA); and Jennifer Barreto of Puerto Rico winning
+   Miss Universe 2026 in San Juan, the pageant's first married
+   winner (Euronews, ANSA).
 
 A QA pass on 26 November re-checked every story against the day's
 wires (Reuters, CNN, AP, UEFA, Forbes India): it fixed the headline
@@ -77,10 +88,25 @@ worldwide on Thursday), added Vietnam's 35% top rate, the Tuesday
 drone strike on a Riyadh tower (11 injured), the Hormuz and OPEC+
 briefs, and fuller football results.
 
+A second, deeper pass the same evening re-read the whole day on
+One Turn News (86 stories) and the USTR coverage, and widened the
+page to the categories it had missed — health (DR Congo Ebola),
+weather (California king tides) and culture (Miss Universe) —
+plus the US leave-Iran advisory and the Bank of Korea rate rise.
+It also sharpened the lead (India's 17% deal rate; nothing in
+force, hearings 25 January — the "second-highest" framing was
+re-verified against the USTR rate tables, where Vietnam's 35% is
+the highest proposed rate and India's 25% the next), added the
+S&P warning on Nvidia's credit rating and Tiangong's five-day
+mission, and rebalanced the layout to the pixel: every story body
+was measured with the renderer's own wrap function and trimmed to
+an exact line count, the two top columns now bottom out within
+9px of each other, and the page still ends at ink row 1013.
+
 ## Verification
 
 - Two consecutive runs of `main.py` produce byte-identical output
-  (sha256 `296b3acc0e93e814eae6f0aad18b9b1a303a90c06b969876d135909eadd960ca`
+  (sha256 `e761785c5cc38b05d14db8345a585e5a38730b7828dc2484e561129d29f13116`
   at the time of writing).
-- Output: PNG, 1024x1024, 93,160 bytes (limit: 1 MiB).
+- Output: PNG, 1024x1024, 100,890 bytes (limit: 1 MiB).
 - Runtime: about half a second, standard library only, no network.
