@@ -40,9 +40,10 @@ summaries on the page stick to what those reports said.
    country-specific rates including China, the EU, Japan and India;
    India 25%, or 17% with a trade deal (second-highest, per
    The Hindu); Vietnam up to 35%; Taiwan 15% with semiconductors
-   exempt; nothing in force yet, hearings open 25 January 2027.
-   Sources: BBC News, The Hindu, USTR reporting via LexBlog,
-   Flexport and HIDA.
+   exempt; South Korea's 15% ceiling maintained; nothing in force
+   yet, hearings open 25 January 2027.
+   Sources: BBC News, The Hindu, Arirang News, USTR reporting via
+   LexBlog, Flexport and HIDA.
 2. **Houthi missiles downed over Riyadh** — Saudi air defences
    destroyed two Houthi ballistic missiles fired at Riyadh; the
    Houthis also claimed attacks on Saudi ports and the Ras Tanura
@@ -66,19 +67,23 @@ summaries on the page stick to what those reports said.
 8. **AI sell-off / Nasdaq near bear market** — Nvidia fell 3.9% as
    AI jitters hit Wall Street, and S&P warned it may cut Nvidia's
    credit rating. Sources: Sky News, BBC Business, One Turn News.
-9. Briefs — Iran's claim that its mines hit two ships in the Strait
+9. Briefs — the day in numbers (14 economies tariffed, the €45bn
+   loan, Brent crude topping $94, the Bank of Korea's rise to
+   3.25%); Iran's claim that its mines hit two ships in the Strait
    of Hormuz, and Sunday's OPEC+ meeting on 2027 output (Reuters);
    the US telling its citizens to leave Iran as war fears grow
-   (Euronews, Middle East Eye); Ebola cases in DR Congo passing
-   12,000 in its worst outbreak (Al Jazeera); king tides and storms
-   flooding California's coast and wrecking part of the Pacifica
-   pier (The Guardian, Phys.org); Spain's snap election on Sunday
-   29 November (Daily Summary Of); the Bank of Korea raising rates
-   to 3.25% (CNBC); Champions League: Liverpool 3–0 at Club Brugge,
-   Lille 2–1 Bayern Munich, Roma 2–2 Paris, Barcelona 4–1 at Sabah
-   (BBC Sport, UEFA); and Jennifer Barreto of Puerto Rico winning
-   Miss Universe 2026 in San Juan, the pageant's first married
-   winner (Euronews, ANSA).
+   (Euronews, Middle East Eye); Kim Jong Un inspecting North
+   Korea's nuclear sites and urging wider tactical nuclear use,
+   and Pyongyang expelling the Swiss envoy (KCNA via Arirang News,
+   Aju Press); Ebola cases in DR Congo passing 12,000 in its worst
+   outbreak (Al Jazeera); king tides and storms flooding
+   California's coast and wrecking part of the Pacifica pier (The
+   Guardian, Phys.org); Spain's snap election on Sunday
+   29 November (Daily Summary Of); Champions League: Liverpool 3–0
+   at Club Brugge, Lille 2–1 Bayern Munich, Roma 2–2 Paris,
+   Barcelona 4–1 at Sabah (BBC Sport, UEFA); and Jennifer Barreto
+   of Puerto Rico winning Miss Universe 2026, the pageant's first
+   married winner (Euronews, ANSA).
 
 A QA pass on 26 November re-checked every story against the day's
 wires (Reuters, CNN, AP, UEFA, Forbes India): it fixed the headline
@@ -103,10 +108,29 @@ was measured with the renderer's own wrap function and trimmed to
 an exact line count, the two top columns now bottom out within
 9px of each other, and the page still ends at ink row 1013.
 
+A third pass spot-checked the briefs' figures against Thursday's
+wires (Bank of Korea to 3.25%: Reuters, the BoK's own release;
+Brent: $94.71 in early Asian trade, Reuters) and found the next
+layer. The lead gains South Korea's maintained 15% ceiling
+(Arirang's USTR coverage) inside its existing five lines. Brent
+crude tops $94 joins the numbers strip — it was one of the day's
+most telling figures and had been buried in the Riyadh body.
+The North Korea brief cut in the second pass is restored: KCNA
+reported Thursday that Kim inspected nuclear material sites and
+urged wider tactical nuclear use, and Pyongyang expelled the
+Swiss envoy — a top story of the day the page had been missing
+entirely; room was found by trimming words, not facts, and the
+briefs still wrap to exactly seven lines. The Ukraine headline's
+verb now matches the reported claim ("damaged", as Kyiv said,
+not "hit"). And the footer credit line now names all eleven
+outlets the page draws on — it previously omitted Sky News,
+AFP, The Hindu and One Turn News, whose reporting the markets,
+space, lead and Riyadh/Cairo stories rest on.
+
 ## Verification
 
 - Two consecutive runs of `main.py` produce byte-identical output
-  (sha256 `e761785c5cc38b05d14db8345a585e5a38730b7828dc2484e561129d29f13116`
+  (sha256 `83bd0b12ab4be0f15f387fb5e328f610b42303243f04d9a3b822a7297d3363b7`
   at the time of writing).
-- Output: PNG, 1024x1024, 100,890 bytes (limit: 1 MiB).
+- Output: PNG, 1024x1024, 103,012 bytes (limit: 1 MiB).
 - Runtime: about half a second, standard library only, no network.

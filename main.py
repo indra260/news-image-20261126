@@ -212,7 +212,8 @@ LEAD = (
     "including China, the European Union, Japan and India. India "
     "faces 25% — 17% with a trade deal — second-highest behind "
     "Vietnam's 35%. Taiwan faces 15%, semiconductors exempt. "
-    "Nothing is in force yet; hearings open on 25 January.",
+    "South Korea stays at 15%. Nothing is in force yet; hearings "
+    "open on 25 January.",
 )
 
 RIYADH = (
@@ -234,7 +235,7 @@ ROW_ONE = [
     ),
     (
         "EUROPE — WAR IN UKRAINE",
-        "FIVE JETS HIT AT RUSSIAN BASE",
+        "FIVE JETS DAMAGED AT RUSSIAN BASE",
         "Kyiv said the strike on Savasleyka airbase damaged three "
         "MiG-31 jets and two Su-34s. Missiles hit Kyiv.",
     ),
@@ -270,32 +271,35 @@ ROW_TWO = [
 
 BRIEFS = [
     ("IN NUMBERS — ", "brief_b"),
-    ("14 economies face new US tariffs • €45bn loan debated in "
-     "Brussels • Bank of Korea raises rates to 3.25% • ", "brief"),
+    ("14 economies face US tariffs • €45bn loan debated • "
+     "Brent crude tops $94 • Bank of Korea raises rates to 3.25% • ", "brief"),
     ("HORMUZ — ", "brief_b"),
-    ("Iran claims its mines hit two ships in the Strait of Hormuz • ", "brief"),
+    ("Iran says its mines hit two ships in the Strait of Hormuz • ", "brief"),
     ("IRAN — ", "brief_b"),
-    ("US tells its citizens to leave Iran as fears of a new war grow • ", "brief"),
+    ("US tells citizens to leave Iran as war fears grow • ", "brief"),
+    ("NORTH KOREA — ", "brief_b"),
+    ("Kim inspects nuclear sites, urges wider tactical nuclear "
+     "use; Swiss envoy expelled • ", "brief"),
     ("HEALTH — ", "brief_b"),
-    ("Ebola cases in DR Congo pass 12,000, its worst outbreak • ", "brief"),
+    ("DR Congo Ebola cases pass 12,000, its worst outbreak • ", "brief"),
     ("WEATHER — ", "brief_b"),
-    ("King tides and storms flood California's coast, wrecking part "
+    ("King tides and storms flood California's coast, wreck part "
      "of Pacifica pier • ", "brief"),
     ("SPAIN — ", "brief_b"),
-    ("Snap election on Sunday could end eight years of left-wing rule • ", "brief"),
+    ("Snap election Sunday could end eight years of left-wing rule • ", "brief"),
     ("FOOTBALL — ", "brief_b"),
-    ("Liverpool win 3–0 at Club Brugge; Lille stun Bayern Munich 2–1; "
-     "Roma hold Paris 2–2; Barcelona win 4–1 at Sabah • ", "brief"),
+    ("Liverpool win 3–0 at Club Brugge; Lille stun Bayern 2–1; "
+     "Roma 2–2 Paris; Barcelona win 4–1 at Sabah • ", "brief"),
     ("OPEC+ — ", "brief_b"),
-    ("Ministers meet on Sunday to set 2027 output policy • ", "brief"),
+    ("Ministers meet Sunday to set 2027 output • ", "brief"),
     ("CULTURE — ", "brief_b"),
-    ("Jennifer Barreto of Puerto Rico wins Miss Universe 2026 in "
-     "San Juan, its first married winner", "brief"),
+    ("Jennifer Barreto wins Miss Universe 2026 for Puerto Rico, "
+     "its first married winner", "brief"),
 ]
 
-SOURCES = ("Compiled from reports by Reuters • BBC • Al Jazeera • Guardian "
-           "• Euronews • CNBC • UEFA — all events reported on Thursday "
-           "26 November 2026")
+SOURCES = ("Compiled from reports by Reuters • BBC • Sky News • Al Jazeera "
+           "• Guardian • AFP • Euronews • CNBC • UEFA • The Hindu "
+           "• One Turn News")
 
 
 # ---------------------------------------------------------------- layout
