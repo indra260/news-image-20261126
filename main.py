@@ -17,7 +17,19 @@ day's reporting (sources in README.md).
 
 import os
 import struct
+import sys
 import zlib
+
+# fontdata.py ships next to this script, but it is not guaranteed to be
+# importable: when the interpreter is started with -P (or -I), the
+# script's own directory is kept off sys.path, so a plain
+# "import fontdata" dies with ModuleNotFoundError before anything is
+# drawn. Put this file's directory back on the path ourselves first --
+# appending is enough and never shadows an installed module of the
+# same name that was already importable.
+_SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+if _SCRIPT_DIR not in sys.path:
+    sys.path.append(_SCRIPT_DIR)
 
 import fontdata
 
